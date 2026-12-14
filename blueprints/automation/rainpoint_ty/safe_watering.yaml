@@ -1,0 +1,32 @@
+blueprint:
+  name: RainPoint-TY riego seguro con auto-apagado
+  description: Enciende el riego (switch o escena) y lo apaga siempre tras X minutos, aunque falle la automatización principal.
+  domain: automation
+  input:
+    target_switch:
+      name: Interruptor o escena de riego
+      selector:
+        entity:
+          domain:
+            - switch
+            - scene
+            - button
+    max_minutes:
+      name: Duración máxima (min)
+      default: 10
+      selector:
+        number:
+          min: 1
+          max: 30
+          unit_of_measurement: min
+trigger:
+  - platform: state
+    entity_id: !input target_switch
+    to: "on"
+action:
+  - delay:
+      minutes: !input max_minutes
+  - service: switch.turn_off
+    target:
+      entity_id: !input target_switch
+mode: restart

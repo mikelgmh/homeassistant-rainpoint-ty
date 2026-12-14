@@ -1,0 +1,13 @@
+{
+  "domain": "rainpoint_ty",
+  "name": "RainPoint-TY",
+  "codeowners": ["@mikelgmh"],
+  "config_flow": true,
+  "documentation": "https://github.com/mikelgmh/homeassistant-rainpoint-ty",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/mikelgmh/homeassistant-rainpoint-ty/issues",
+  "loggers": ["custom_components.rainpoint_ty"],
+  "requirements": [],
+  "version": "0.1.0"
+}

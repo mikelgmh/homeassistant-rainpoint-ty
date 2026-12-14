@@ -1,0 +1,10 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "RainPoint-TY (TTP106W)",
+        "description": "v0.1.0 scaffold. Esta integración aún no controla la bomba directamente. Instálala y sigue el README: primero valida tu TTP106W con la app Smart Life + integración oficial Tuya, luego aporta los datapoints para construir las entidades."
+      }
+    }
+  }
+}

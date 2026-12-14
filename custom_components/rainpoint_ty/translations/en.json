@@ -1,0 +1,10 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "RainPoint-TY (TTP106W)",
+        "description": "v0.1.0 scaffold. This integration does not control the pump directly yet. Install it and follow the README: first validate your TTP106W with the Smart Life app + official Tuya integration, then share datapoints to build entities."
+      }
+    }
+  }
+}
